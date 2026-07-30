@@ -1,0 +1,37 @@
+.dashboard {
+  display: grid;
+  gap: 10px;
+  margin-top: 11px;
+}
+
+.expanded {
+  height: clamp(540px, 74vh, 800px);
+}
+
+.tileSlot {
+  min-width: 0;
+  min-height: 0;
+}
+
+@media (max-width: 760px) {
+  .expanded {
+    height: clamp(480px, 68vh, 640px);
+  }
+}
+
+@media (max-width: 620px) {
+  .dashboard {
+    display: flex !important;
+    flex-direction: column;
+    height: auto !important;
+  }
+
+  .tileSlot {
+    height: 210px;
+  }
+
+  .expanded .tileSlot {
+    height: auto;
+    min-height: 210px;
+  }
+}

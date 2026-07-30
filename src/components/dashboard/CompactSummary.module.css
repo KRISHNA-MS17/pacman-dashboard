@@ -1,0 +1,206 @@
+.card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* ── Shared header ── */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #707070;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  flex-shrink: 0;
+  width: 100%;
+}
+
+.monitoringIcon {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  color: #707070;
+}
+
+/* ── Body ── */
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.primaryRow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.primaryRow strong {
+  color: #d11082;
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  line-height: 1;
+  font-style: normal;
+}
+
+.suffix {
+  font-size: 0.72em;
+  font-weight: 400;
+  font-style: normal;
+  margin-left: 1px;
+}
+
+.stackedLabel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  color: #d11082;
+  font-size: 11px;
+  line-height: 1.2;
+  text-align: left;
+}
+
+.stackedLabel i {
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.contextLine {
+  font-size: 9px !important;
+  margin-top: 2px;
+  opacity: 0.95;
+}
+
+.inlineLabel {
+  color: #d11082;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.2;
+  text-align: left;
+}
+
+/* ── Bottom secondary metric (Cost reference) ── */
+.secondaryFooter {
+  flex-shrink: 0;
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  width: 100%;
+  padding-bottom: 2px;
+}
+
+.secondaryFooter strong {
+  color: #c2185b;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.secondaryFooter small {
+  color: #757575;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+/* ── Inline detail lines (monitoring, inventory) ── */
+.detailInline {
+  margin: 0;
+  font-size: 11px;
+  color: #999;
+}
+
+.detailInline b {
+  color: #666;
+  font-weight: 700;
+}
+
+/* ── Compliance rules line ── */
+.rulesLine {
+  margin: 0;
+  font-size: 12px;
+  color: #999;
+}
+
+.rulesLine b {
+  color: #555;
+  font-weight: 700;
+}
+
+/* ── Breakdown footer ── */
+.breakdown {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  flex-shrink: 0;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.breakdown[data-cols='4'] b {
+  font-size: 13px;
+}
+
+.breakdown b {
+  color: #d11082;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.breakdown em {
+  display: block;
+  margin-top: 3px;
+  font-size: 10px;
+  color: #707070;
+  font-style: normal;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+/* ── Utilization gauges ── */
+.gaugeRow {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 20px;
+}
+
+.gauge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.gaugeIcon {
+  color: #d11082;
+  font-size: 30px;
+  line-height: 0.35;
+  display: block;
+}
+
+.gauge em {
+  font-size: 10px;
+  color: #707070;
+  font-style: normal;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 620px) {
+  .primaryRow strong { font-size: 28px; }
+  .gaugeRow { gap: 18px; }
+}

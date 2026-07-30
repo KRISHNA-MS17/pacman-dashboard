@@ -1,0 +1,183 @@
+/* ── Cost & Inventory expanded charts ── */
+.costChart,
+.inventoryChart {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  cursor: zoom-in;
+}
+
+.chartArea {
+  flex: 1;
+  min-height: 0;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 6px 0 4px;
+  font-size: 9px;
+  color: #888;
+}
+
+.legend span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.swatchPink,
+.swatchGray {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+}
+
+.swatchPink { background: #df2791; }
+.swatchGray { background: #c8c8c8; }
+
+.swatchLinePink,
+.swatchLineGray,
+.swatchLineBlue,
+.swatchLinePinkDashed,
+.swatchLineGreen {
+  display: inline-block;
+  width: 14px;
+  height: 0;
+  border-top: 2px solid;
+}
+
+.swatchLinePink { border-color: #df2791; }
+.swatchLineGray { border-top-style: dashed; border-color: #c8c8c8; }
+.swatchLineBlue { border-color: #5b8ec9; }
+.swatchLinePinkDashed { border-top-style: dashed; border-color: #df2791; }
+.swatchLineGreen { border-color: #4e9268; }
+
+.chartFooter {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  padding-top: 2px;
+}
+
+.chartFooter strong {
+  color: #df2791;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.chartFooter > span {
+  color: #df2791;
+  font-size: 11px;
+}
+
+.chartFooter em {
+  margin-left: auto;
+  color: #7a7a7a;
+  font-size: 10px;
+  font-style: normal;
+}
+
+.footerLabel {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+  font-style: normal;
+}
+
+.footerLabel i { font-style: normal; }
+
+/* ── Other expanded views ── */
+.compliance {
+  position: relative;
+  height: 100%;
+  cursor: zoom-in;
+}
+
+.compliance footer {
+  position: absolute;
+  bottom: 4px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+}
+
+.compliance i { color: #df2791; font-style: normal; text-align: center; }
+.compliance b { display: block; font-size: 17px; }
+.compliance em { color: #777; display: block; font-size: 10px; font-style: normal; margin-top: 3px; }
+
+.monitoring {
+  height: 100%;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  position: relative;
+  cursor: zoom-in;
+}
+
+.health {
+  display: grid;
+  grid-template-columns: repeat(3, 22px);
+  gap: 13px;
+  justify-content: center;
+}
+
+.health i {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(110, 110, 110, .08);
+}
+
+.monitoring b { color: #df2791; font-size: 29px; margin-right: 4px; }
+.monitoring span { color: #df2791; font-size: 12px; }
+.monitoring small { display: block; color: #777; font-size: 10px; }
+
+.monitoring footer {
+  position: absolute;
+  bottom: 6px;
+  width: 100%;
+  text-align: center;
+  color: #df2791;
+  font-size: 15px;
+}
+
+.monitoring em { color: #777; font-size: 10px; font-style: normal; }
+
+.utilization {
+  height: 100%;
+  display: grid;
+  grid-template-rows: repeat(3, 1fr);
+  gap: 5px;
+  cursor: zoom-in;
+}
+
+.utilization > div {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  align-items: center;
+}
+
+.utilization span {
+  color: #777;
+  font-size: 11px;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  text-align: center;
+}
+
+.utilization b { display: block; margin-top: 6px; color: #df2791; font-size: 10px; }
+
+.storage {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  cursor: zoom-in;
+}
+
+.storage footer { display: flex; justify-content: flex-start; }
+.storage footer b { color: #df2791; font-size: 26px; font-weight: 700; }
+.storage footer em { margin-left: 4px; color: #df2791; font-size: 11px; font-style: normal; font-weight: normal; }

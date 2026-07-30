@@ -1,0 +1,9 @@
+.header { height: 70px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; color: white; }
+.iconButton { position: relative; width: 38px; height: 38px; padding: 0; border: 0; background: transparent; color: inherit; cursor: pointer; display: inline-grid; place-items: center; border-radius: 50%; }
+.iconButton:hover { background: rgba(255,255,255,.11); }
+.brand { display: flex; align-items: center; gap: 5px; font-weight: bold; }
+.brandMark { font-size: 30px; line-height: 1; transform: rotate(8deg); }
+.dotRow { display: flex; gap: 4px; margin-top: 2px; }
+.dotRow i { width: 4px; height: 4px; border-radius: 50%; background: #da3296; }
+.actions { justify-self: end; display: flex; gap: 7px; }
+.actions b { position: absolute; width: 8px; height: 8px; right: 6px; top: 6px; border-radius: 50%; background: #e52c97; border: 1px solid #313132; }

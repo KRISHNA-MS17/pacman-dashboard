@@ -1,0 +1,151 @@
+.tile {
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  background: rgba(255, 255, 255, .98);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .22);
+  padding: 22px 24px;
+  transition: box-shadow .2s;
+}
+
+.tile:hover { box-shadow: 0 6px 16px rgba(0, 0, 0, .28); }
+
+.cover {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* ── Expanded header ── */
+.header {
+  position: relative;
+  z-index: 1;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  font-size: 13px;
+  color: #707070;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.header span { display: flex; align-items: center; gap: 7px; }
+
+.close {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  pointer-events: auto;
+  color: #999;
+  border: 0;
+  padding: 4px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  pointer-events: none;
+}
+
+.compact .content { height: 100%; }
+.expanded .content { height: calc(100% - 26px); }
+
+/* ── Compact wrapper ── */
+.compact {
+  padding: 18px 20px 16px;
+}
+
+.compactCard {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Expanded ── */
+.expanded { padding: 18px 22px 14px; }
+.visual { height: 100%; pointer-events: auto; }
+
+/* ── Strip (partner bar) ── */
+.strip {
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+}
+
+.stripBar {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stripTitle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #707070;
+  letter-spacing: 0.03em;
+}
+
+.stripValue {
+  color: #d11082;
+  font-size: 12px;
+}
+
+.stripValue strong {
+  font-size: 22px;
+  font-weight: 700;
+  margin-right: 4px;
+}
+
+/* ── Detail dialog ── */
+.detailOverlay {
+  position: fixed;
+  z-index: 10;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  background: rgba(10, 10, 11, .66);
+  pointer-events: auto;
+}
+
+.detailCard {
+  position: relative;
+  width: min(940px, 96vw);
+  height: min(680px, 88vh);
+  padding: 28px;
+  background: #fff;
+  box-shadow: 0 22px 65px rgba(0, 0, 0, .5);
+}
+
+.detailCard > button {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: 0;
+  color: #777;
+  cursor: pointer;
+}
+
+.detailCard h2 { margin: 0 0 16px; color: #686868; font-size: 18px; }
+.detailChart { height: calc(100% - 40px); }
+
+@media (max-width: 620px) {
+  .compact { padding: 14px 16px; }
+}
